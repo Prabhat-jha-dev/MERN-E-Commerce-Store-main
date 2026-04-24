@@ -1,0 +1,4 @@
+#navigation-container {
+  transition: width 0.3s ease-in-out;
+  overflow: hidden;
+}
